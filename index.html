@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORGANIZE</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg,
+                    #5b9ac2 0%,
+                    #781a8f 50%,
+                    #551448 100%);
+            color: white;
+        }
+
+        .banner {
+            text-align: center;
+            max-width: 800px;
+            padding: 40px;
+        }
+
+        .logo {
+            width: 280px;
+            max-width: 90%;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            color: #e5e7eb;
+            margin-bottom: 40px;
+        }
+
+        .btn-download {
+            display: inline-block;
+            padding: 18px 40px;
+            background: white;
+            color: #4f2cf0;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: .3s;
+        }
+
+        .btn-download:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 255, 255, .25);
+        }
+
+        .info {
+            margin-top: 30px;
+            font-size: .9rem;
+            opacity: .8;
+        }
+
+        @media(max-width:768px) {
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+
+            .btn-download {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="banner">
+
+        <img src="ORGANIZE-logo-256x64.png" alt="ORGANIZE" class="logo">
+
+        <h1>Organize sua vida de forma simples</h1>
+
+        <p>
+            O ORGANIZE ajuda você a gerenciar tarefas,
+            compromissos e objetivos em um único lugar.
+            Mais produtividade, mais organização e menos estresse.
+        </p>
+
+        <a href="https://smudge-khaki-17412389.figma.site/" class="btn-download" target="_blank">
+            Acesse Nosso Aplicativo
+        </a>
+
+        <div class="info">
+            © 2026 Aura Tecnologia | Todos os direitos reservados
+        </div>
+
+    </section>
+
+    <script>
+        document.querySelector(".btn-download")
+            .addEventListener("click", () => {
+                console.log("Clique no botão de download");
+            });
+    </script>
+
+</body>
+
+</html>
